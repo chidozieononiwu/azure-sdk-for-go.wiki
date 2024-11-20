@@ -15,7 +15,7 @@
 ## Generating SDK Code with MPG
 
 ### 1. Configure Python Emitter in tspconfig.yaml
-Identify the `tspconfig.yaml` file for your package in the `REST` repo and ensure there is a configuration for Go SDK.
+Identify the `tspconfig.yaml` file for your package in the `REST` repo and ensure there is a configuration for the Go SDK.
 
 ```yaml
 options:
@@ -31,6 +31,18 @@ options:
     inject-spans: true
     remove-unreferenced-types: true
 ```
+
+### 2. Install Autorest
+```cmmd
+npm install -g autorest@latest
+```
+
+### 3. Install TypeSpec Client Generator
+```cmd
+npm install -g @azure-tools/typespec-client-generator-cli
+```
+
+
 
 
 
