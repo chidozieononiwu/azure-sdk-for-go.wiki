@@ -1,11 +1,38 @@
 # Getting Started
 ## Prerequisites
+- [Node.js 18.x LTS](https://nodejs.org/en/download) or later
 
-## Setup your repo
-- Fork and clone the SDK ([azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)) repo.
-- Create a branch in the SDK repo to work on.
-- Make sure your TypeSpec definition is merged into `main` branch of the Rest ([azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs)) repo.
+## Repo Setup
+- Fork and clone the `SDK` ([azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)) repo.
+- Create a branch in the `SDK` repo to work on.
+- Make sure your TypeSpec definition is merged into `main` branch of the `REST` ([azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs)) repo.
 
-## Project service name and package name
-- Service Name: The short name of the Azure service, consistent across all SDK languages repos. It is also, the name of the parent directory under specifications that contains the REST API definitions in the REST repo.
+## Project Service Name and Package Name
+- **Service Name**: The short name of the Azure service, consistent across all SDK language repos. It is also, the name of the parent directory under the specifications directory of the `REST` repo that contains the API definitions.
+
+## Project Folder Structure
+
+## Generating SDK Code with MPG
+
+### 1. Configure Python Emitter in tspconfig.yaml
+Identify the `tspconfig.yaml` file for your package in the `REST` repo and ensure there is a configuration for Go SDK.
+
+```yaml
+options:
+  "@azure-tools/typespec-go":
+    service-dir: "SERVICE_DIRECTORY_NAME"
+    package-dir: "PACKAGE_DIRECTORY_NAME"
+    module: "github.com/Azure/azure-sdk-for-go/{service-dir}/{package-dir}"
+    fix-const-stuttering: true
+    flavor: "azure"
+    generate-examples: true
+    generate-fakes: true
+    head-as-boolean: true
+    inject-spans: true
+    remove-unreferenced-types: true
+```
+
+
+
+
 
