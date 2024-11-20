@@ -33,7 +33,7 @@ options:
 ```
 
 ### 2. Install Autorest
-```cmmd
+```cmd
 npm install -g autorest@latest
 ```
 
@@ -41,6 +41,8 @@ npm install -g autorest@latest
 ```cmd
 npm install -g @azure-tools/typespec-client-generator-cli
 ```
+
+
 
 
 
