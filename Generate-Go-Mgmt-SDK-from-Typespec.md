@@ -1,6 +1,7 @@
 # Getting Started
 ## Prerequisites
 - [Node.js 18.x LTS](https://nodejs.org/en/download) or later
+- [Go 1.23.x](https://go.dev/dl/) or later
 
 ## Repo Setup
 - Fork and clone the `SDK` ([azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)) repo.
