@@ -28,16 +28,11 @@
     git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-sdk-for-go.git
   ```
 
-### 2. Install Autorest
-```cmd
-npm install -g autorest@latest
-```
-
-### 3. Install TypeSpec Client Generator
-```cmd
-npm install -g @azure-tools/typespec-client-generator-cli
-```
-
+## Steps
+1. Complete the prerequisites listed above
+2. Run [automation_init.sh](https://github.com/Azure/azure-sdk-for-go/blob/main/eng/scripts/automation_init.sh)
+3. Create a `generatedInput.json` file locally
+4. Run 
 
 
 
