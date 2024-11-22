@@ -51,13 +51,13 @@
         "headSha": "SHA_OF_AZURE-REST-API-SPECS_REPO",
         "repoHttpsUrl": "https://github.com/Azure/azure-rest-api-specs",
         "relatedTypeSpecProjectFolder": [
-          "specification/SERVICE_DIRECTORY_NAME/resource-manager/readme.md"
+          "specification/SERVICE_DIRECTORY_NAME/PACKAGE_DIRECTORY_NAME/"
         ]
       }
    ```
 4. Run the Generator
    ```
-     generator automation-v2 generatedInput.json generateOutput.json
+     generator automation-v2 "PATH_TO_generatedInput.json" generateOutput.json
    ```
    > generatedInput.json is the file you created in step 3, enter the path to the file. generateOutput.json is a parameter for the name of the output file that will be created by the script.
    
