@@ -20,19 +20,23 @@
     ```
 - Local Clone of Rest Spec Repo Fork
 
-  ```pwsh
+  ```
     git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-rest-api-specs.git
   ```
 - Local Clone of Go Language Repo Fork
 
-  ```pwsh
+  ```
     git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-sdk-for-go.git
   ```
 
 ## Steps
 1. Complete the prerequisites listed above
 2. Run [automation_init.sh](https://github.com/Azure/azure-sdk-for-go/blob/main/eng/scripts/automation_init.sh)
+   ```
+     ./automation_init.sh output.json
+   ```
 3. Create a `generatedInput.json` file locally
+  
 4. Run 
 
 
