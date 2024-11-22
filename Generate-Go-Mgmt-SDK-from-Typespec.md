@@ -41,7 +41,7 @@
    ```
      ./automation_init.sh output.json
    ```
-   > On windows you can use Git Bash to run the script, output.json is a parameter and will be created by the script.
+   > On windows you can use Git Bash to run the script. output.json is a parameter and will be created by the script.
 3. Create a `generatedInput.json` file locally similar to that shown below
 
    ```json
