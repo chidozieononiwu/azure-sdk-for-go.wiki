@@ -20,15 +20,19 @@
          remove-unreferenced-types: true
     ```
 - Local Clone of Rest API Spec Repo Fork
+  - If you don't already have a fork, [Fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository) the [Rest API Spec Repo](https://github.com/Azure/azure-rest-api-specs).
+  - Clone your fork of the repo.
 
-  ```
-    git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-rest-api-specs.git
-  ```
+    ```
+      git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-rest-api-specs.git
+    ```
 - Local Clone of Go Language Repo Fork
+  - If you don't already have a fork, [Fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository) the [Go Repo](https://github.com/Azure/azure-sdk-for-go).
+  - Clone your fork of the repo.
 
-  ```
-    git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-sdk-for-go.git
-  ```
+    ```
+      git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-sdk-for-go.git
+    ```
 
 ## Steps
 1. Complete the prerequisites listed above
