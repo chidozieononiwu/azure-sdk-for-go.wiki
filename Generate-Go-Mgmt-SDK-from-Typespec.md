@@ -32,11 +32,40 @@
 ## Steps
 1. Complete the prerequisites listed above
 2. Run [automation_init.sh](https://github.com/Azure/azure-sdk-for-go/blob/main/eng/scripts/automation_init.sh)
+
    ```
      ./automation_init.sh output.json
    ```
-3. Create a `generatedInput.json` file locally
-  
+3. Create a `generatedInput.json` file locally similar to that shown below
+
+   ```json
+      {
+        "dryRun": false,
+        "specFolder": "../../../../../azure-rest-api-specs",
+        "headSha": "02fd905efd0d7a6bc1ccfb5398de65d7391f709d",
+        "headRef": "refs/pull/31640/merge",
+        "repoHttpsUrl": "https://github.com/Azure/azure-rest-api-specs",
+        "trigger": "pullRequest",
+        "changedFiles": [
+           "specification/storage/resource-manager/Microsoft.Storage/stable/2024-01-01/examples/StorageAccountCreateObjectReplicationPolicyOnDestination.json",
+           "specification/storage/resource-manager/Microsoft.Storage/stable/2024-01-01/examples/StorageAccountCreateObjectReplicationPolicyOnSource.json",
+           "specification/storage/resource-manager/Microsoft.Storage/stable/2024-01-01/examples/StorageAccountGetObjectReplicationPolicy.json",
+           "specification/storage/resource-manager/Microsoft.Storage/stable/2024-01-01/examples/StorageAccountListObjectReplicationPolicies.json",
+           "specification/storage/resource-manager/Microsoft.Storage/stable/2024-01-01/examples/StorageAccountUpdateObjectReplicationPolicyOnDestination.json",
+           "specification/storage/resource-manager/Microsoft.Storage/stable/2024-01-01/examples/StorageAccountUpdateObjectReplicationPolicyOnSource.json",
+           "specification/storage/resource-manager/Microsoft.Storage/stable/2024-01-01/storage.json"
+        ],
+        "installInstructionInput": {
+          "isPublic": false,
+          "downloadUrlPrefix": "Azure/31640/azure-sdk-for-go/",
+          "downloadCommandTemplate": "curl -L \"{URL}\" -o {FILENAME}",
+          "trigger": "pullRequest"
+        },
+        "relatedReadmeMdFiles": [
+          "specification/storage/resource-manager/readme.md"
+        ]
+      }
+   ```
 4. Run 
 
 
