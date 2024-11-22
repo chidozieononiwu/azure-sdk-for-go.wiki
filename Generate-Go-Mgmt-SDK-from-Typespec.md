@@ -2,7 +2,8 @@
 ## Prerequisites
 - [Node.js 18.x LTS](https://nodejs.org/en/download) or later
 - [Go 1.23.x](https://go.dev/doc/install) or later
-- Identify the `tspconfig.yaml` file for your package in the `REST` repo and ensure there is a configuration for the Go SDK similar to that shown below.
+- [Git](https://git-scm.com/downloads)
+- Identify the `tspconfig.yaml` file for your package in the [Rest API Spec Repo](https://github.com/Azure/azure-rest-api-specs) and ensure there is a configuration for the Go SDK similar to that shown below and in [this example](https://github.com/Azure/azure-rest-api-specs/blob/b09c9ec927456021dc549e111fa2cac3b4b00659/specification/contosowidgetmanager/Contoso.Management/tspconfig.yaml#L40)
 
      ```yaml
      options:
@@ -18,7 +19,7 @@
          inject-spans: true
          remove-unreferenced-types: true
     ```
-- Local Clone of Rest Spec Repo Fork
+- Local Clone of Rest API Spec Repo Fork
 
   ```
     git clone https://github.com/{YOUR_GITHUB_USERNAME}/azure-rest-api-specs.git
