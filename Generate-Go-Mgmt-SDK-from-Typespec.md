@@ -50,7 +50,7 @@
         "specFolder": "LOCAL_AZURE-REST-API-SPECS_REPO_ROOT",
         "headSha": "SHA_OF_AZURE-REST-API-SPECS_REPO",
         "repoHttpsUrl": "https://github.com/Azure/azure-rest-api-specs",
-        "relatedReadmeMdFiles": [
+        "relatedTypeSpecProjectFolder": [
           "specification/SERVICE_DIRECTORY_NAME/resource-manager/readme.md"
         ]
       }
