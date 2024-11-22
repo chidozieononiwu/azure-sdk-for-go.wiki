@@ -51,7 +51,7 @@
    ```
 4. Run the Generator
    ```
-     generator automation-v2 ./generateInput.json ./generateOutput.json
+     generator automation-v2 generatedInput.json generateOutput.json
    ```
 
 
