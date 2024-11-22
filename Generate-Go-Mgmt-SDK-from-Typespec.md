@@ -37,10 +37,11 @@
 ## Steps
 1. Complete the prerequisites listed above
 2. Run [automation_init.sh](https://github.com/Azure/azure-sdk-for-go/blob/main/eng/scripts/automation_init.sh)
-
+ 
    ```
      ./automation_init.sh output.json
    ```
+   > On windows you can use Git Bash to run the script, also output.json is a parameter and will be created by the script.
 3. Create a `generatedInput.json` file locally similar to that shown below
 
    ```json
@@ -58,7 +59,9 @@
    ```
      generator automation-v2 generatedInput.json generateOutput.json
    ```
-   View information about the generated SDK in `generateOutput.json`
+   > generatedInput.json is the file created in step 3, enter the path to the file. generateOutput.json is a parameter for the name of the output file that will be created by the script.
+   
+5. View information about the generated SDK in `generateOutput.json`
 
 
 
