@@ -59,7 +59,7 @@
    ```
      generator automation-v2 "PATH_TO_generatedInput.json" generateOutput.json
    ```
-   > generatedInput.json is the file you created in step 3, enter the path to the file. generateOutput.json is a parameter for the name of the output file that will be created by the script.
+   > generateOutput.json is a parameter for the name of the output file that will be created by the script.
    
 5. View information about the generated SDK in `generateOutput.json`
 
