@@ -53,8 +53,7 @@
    ```
      generator automation-v2 generatedInput.json generateOutput.json
    ```
-
-4. View information about the generated SDK in `generateOutput.json`
+   View information about the generated SDK in `generateOutput.json`
 
 
 
