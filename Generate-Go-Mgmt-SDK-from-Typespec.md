@@ -1,6 +1,7 @@
 # Getting Started
 ## Prerequisites
 - [Node.js 18.x LTS](https://nodejs.org/en/download) or later
+- [Go 1.23.x](https://go.dev/doc/install) or later
 - Identify the `tspconfig.yaml` file for your package in the `REST` repo and ensure there is a configuration for the Go SDK similar to that shown below.
 
      ```yaml
