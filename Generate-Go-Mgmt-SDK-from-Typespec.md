@@ -49,7 +49,10 @@
         ]
       }
    ```
-4. Run 
+4. Run the Generator
+   ```
+     generator automation-v2 ./generateInput.json ./generateOutput.json
+   ```
 
 
 
