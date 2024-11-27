@@ -63,6 +63,7 @@
    > generateOutput.json is a parameter for the name of the output file that will be created by the script.
    
 5. View information about the generated SDK in `generateOutput.json`
+6. Prepare your SDK for release. The necessary approvals, guidance for testing, documentation, and release pipelines is described in your release plan. More information about the Azure SDK Release Tool is [here](https://eng.ms/docs/products/azure-developer-experience/plan/release-plan)
 
 
 
