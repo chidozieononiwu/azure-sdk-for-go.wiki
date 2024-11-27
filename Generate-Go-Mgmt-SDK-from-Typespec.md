@@ -40,10 +40,10 @@
  
    ```sh
      cd "~/azure-sdk-for-go/eng/scripts" # navigate to the script directory
-     ./automation_init.sh output.json # output.json is created by the script
+     ./automation_init.sh
    ```
-   > On windows you can use Git Bash to run the script. output.json is a parameter and will be created by the script.
-3. Create a `generatedInput.json` file locally similar to that shown below
+   > On windows you can use Git Bash to run the script. This script also installs the generator as a global tool.
+3. Create a local json file named `generatedInput.json` with content similar to that shown below
 
    ```json
       {
@@ -56,7 +56,7 @@
         ]
       }
    ```
-4. Run the Generator
+4. Run the [Generator](https://github.com/chidozieononiwu/azure-sdk-for-go/tree/main/eng/tools/generator)
    ```sh
      generator automation-v2 "PATH_TO_generatedInput.json" generateOutput.json
    ```
